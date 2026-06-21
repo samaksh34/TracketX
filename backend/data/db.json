@@ -1,0 +1,130 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "password": "$2a$10$hgVlk.CJLzTwc4ujJJXiq.llj4wQoJHm8xnkT97CizMblLEbIgKXi",
+      "avatar": "https://ui-avatars.com/api/?name=John+Doe&background=0ea5e9&color=fff"
+    },
+    {
+      "id": "1782009970052",
+      "name": "samaksh saxena",
+      "email": "samakshsaxena03@gmail.com",
+      "password": "$2a$10$iT0m3ysdHtHOk8io1AuF4e1EhYQ.fioxjoD5.n6p.oeMff2zHadRW",
+      "avatar": "https://ui-avatars.com/api/?name=samaksh%20saxena&background=0ea5e9&color=fff"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "1782010204213",
+      "userId": "1782009970052",
+      "title": "car parking",
+      "amount": 1000,
+      "category": "Utilities",
+      "date": "2026-06-21",
+      "description": "innova + santro",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "1782010131398",
+      "userId": "1782009970052",
+      "title": "dinner",
+      "amount": 3800,
+      "category": "Food",
+      "date": "2026-06-21",
+      "description": "dal paneer roti sabji",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "1782010076000",
+      "userId": "1782009970052",
+      "title": "trip",
+      "amount": 10000,
+      "category": "Transportation",
+      "date": "2026-06-21",
+      "description": "petrol",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "1",
+      "userId": "1",
+      "title": "Grocery Shopping",
+      "amount": 125.5,
+      "category": "Food",
+      "date": "2025-11-28",
+      "description": "Weekly grocery shopping at Walmart",
+      "paymentMethod": "Credit Card"
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "title": "Electric Bill",
+      "amount": 89.99,
+      "category": "Utilities",
+      "date": "2025-11-27",
+      "description": "Monthly electricity bill",
+      "paymentMethod": "Bank Transfer"
+    },
+    {
+      "id": "3",
+      "userId": "1",
+      "title": "Netflix Subscription",
+      "amount": 15.99,
+      "category": "Entertainment",
+      "date": "2025-11-25",
+      "description": "Monthly Netflix subscription",
+      "paymentMethod": "Credit Card"
+    },
+    {
+      "id": "4",
+      "userId": "1",
+      "title": "Gas Station",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-11-24",
+      "description": "Fuel for car",
+      "paymentMethod": "Debit Card"
+    },
+    {
+      "id": "5",
+      "userId": "1",
+      "title": "Restaurant Dinner",
+      "amount": 67.8,
+      "category": "Food",
+      "date": "2025-11-23",
+      "description": "Dinner at Italian restaurant",
+      "paymentMethod": "Credit Card"
+    },
+    {
+      "id": "6",
+      "userId": "1",
+      "title": "Gym Membership",
+      "amount": 50,
+      "category": "Health",
+      "date": "2025-11-20",
+      "description": "Monthly gym membership",
+      "paymentMethod": "Bank Transfer"
+    },
+    {
+      "id": "7",
+      "userId": "1",
+      "title": "Coffee Shop",
+      "amount": 12.5,
+      "category": "Food",
+      "date": "2025-11-19",
+      "description": "Morning coffee and pastry",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "8",
+      "userId": "1",
+      "title": "Internet Bill",
+      "amount": 59.99,
+      "category": "Utilities",
+      "date": "2025-11-18",
+      "description": "Monthly internet service",
+      "paymentMethod": "Bank Transfer"
+    }
+  ]
+}
